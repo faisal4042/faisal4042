@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://x.com/f404r"><img alt="X: @f404r" src="https://img.shields.io/badge/X-%40f404r-0b1220?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="#arabic"><img alt="Read in Arabic" src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%82%D8%B1%D8%A3%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-0ea5c4?style=for-the-badge&labelColor=0b1220"></a>
+  <a href="#arabic"><img alt="Read in Arabic" src="https://img.shields.io/badge/Read%20in-Arabic-0ea5c4?style=for-the-badge&labelColor=0b1220"></a>
 </p>
 
 <p align="center">
