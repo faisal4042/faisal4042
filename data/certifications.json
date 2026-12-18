@@ -28,9 +28,9 @@
       "expiry_date": "",
       "credential_id": "",
       "show_credential_id": false,
-      "verify_url": "",
-      "verified": false,
-      "logo": ""
+      "verify_url": "https://certificates.copc.com/9ecb32f2-6697-49cc-b6a7-2201831c8f1b",
+      "verified": true,
+      "logo": "assets/certifications/logos/copc-hpmt.png"
     },
     {
       "id": "ecppt",
@@ -42,9 +42,9 @@
       "expiry_date": "",
       "credential_id": "",
       "show_credential_id": false,
-      "verify_url": "",
-      "verified": false,
-      "logo": ""
+      "verify_url": "https://certs.ine.com/b93ccbe8-47c6-4a79-9db6-6f2a1423bac5",
+      "verified": true,
+      "logo": "assets/certifications/logos/ecppt.png"
     },
     {
       "id": "ejpt",
@@ -56,9 +56,9 @@
       "expiry_date": "",
       "credential_id": "",
       "show_credential_id": false,
-      "verify_url": "",
-      "verified": false,
-      "logo": ""
+      "verify_url": "https://certs.ine.com/d02bf5fa-b6bf-4643-895d-a523b30b6a4c",
+      "verified": true,
+      "logo": "assets/certifications/logos/ejpt.png"
     },
     {
       "id": "ccna",
@@ -70,9 +70,9 @@
       "expiry_date": "2027-01",
       "credential_id": "",
       "show_credential_id": false,
-      "verify_url": "",
-      "verified": false,
-      "logo": ""
+      "verify_url": "https://www.credly.com/badges/672eb74e-eea7-4612-8025-138b888640b6",
+      "verified": true,
+      "logo": "assets/certifications/logos/ccna.png"
     }
   ]
 }

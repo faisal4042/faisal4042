@@ -24,6 +24,8 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 MIME = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml", ".webp": "image/webp"}
 REQUIRED = ("name", "issuer", "issue_date")
 MAX_LOGO_BYTES = 60_000
+LOGO = 64       # logo tile size
+TEXT_X = 102    # where the text column starts
 
 
 def parse_date(value: str) -> date | None:
@@ -83,7 +85,7 @@ def logo_markup(cert: dict, x: float, y: float, size: float, t: dict) -> str:
         return (
             f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{round(size * 0.24, 1)}" fill="#ffffff" '
             f'stroke="{t["border"]}" stroke-opacity="{t["border_op"]}"/>'
-            f'<image x="{x + 6}" y="{y + 6}" width="{size - 12}" height="{size - 12}" preserveAspectRatio="xMidYMid meet" '
+            f'<image x="{x + 5}" y="{y + 5}" width="{size - 10}" height="{size - 10}" preserveAspectRatio="xMidYMid meet" '
             f'href="data:{MIME[path.suffix.lower()]};base64,{data}"/>'
         )
     if rel:
@@ -108,7 +110,7 @@ def name_lines(cert: dict) -> list[str]:
     """Up to three lines. A "\\n" in the name forces a line break at that point."""
     lines: list[str] = []
     for part in str(cert["name"]).split("\n"):
-        lines += wrap(part.strip(), HALF - 90 - PAD, 15, 0.56)
+        lines += wrap(part.strip(), HALF - TEXT_X - PAD, 15, 0.56)
     return lines[:3]
 
 
@@ -119,22 +121,22 @@ def card_height(cert: dict) -> int:
 
 def card(cert: dict, t: dict, height: int) -> str:
     w = HALF
-    body = frame(w, height, t) + logo_markup(cert, PAD, PAD + 4, 52, t)
+    body = frame(w, height, t) + logo_markup(cert, PAD, PAD + 4, LOGO, t)
     category = str(cert.get("category", "")).upper()
     if category:
-        body += text(90, 36, category[:44], 9, t["t3"], 600, MONO, extra=' letter-spacing="1"')
+        body += text(TEXT_X, 36, category[:44], 9, t["t3"], 600, MONO, extra=' letter-spacing="1"')
     y = 58
     for i, line in enumerate(name_lines(cert)):
-        body += text(90, y + i * 19, line, 15, t["t1"], 600)
+        body += text(TEXT_X, y + i * 19, line, 15, t["t1"], 600)
     y += (len(name_lines(cert)) - 1) * 19 + 20
-    body += text(90, y, cert["issuer"], 12.5, t["accent_text"], 600)
+    body += text(TEXT_X, y, cert["issuer"], 12.5, t["accent_text"], 600)
     y += 8
     for line in detail_lines(cert):
         y += 17
-        body += text(90, y, line, 11.5, t["t2"])
+        body += text(TEXT_X, y, line, 11.5, t["t2"])
     if is_verified(cert):
         y += 17
-        body += icon("check", 90, y - 10, 12, t["a2"], 2.8) + text(107, y, "Verified credential", 11.5, t["accent_text"], 600)
+        body += icon("check", TEXT_X, y - 10, 12, t["a2"], 2.8) + text(TEXT_X + 17, y, "Verified credential", 11.5, t["accent_text"], 600)
     spoken = f'{plain_name(cert)}, issued by {cert["issuer"].rstrip(".")}. ' + ". ".join(detail_lines(cert)) + "."
     if is_verified(cert):
         spoken += " Verified credential."
