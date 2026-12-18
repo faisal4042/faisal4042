@@ -1,0 +1,224 @@
+{
+  "name": "Faisal",
+  "github_login": "faisal4042",
+  "headline": "Software Developer | AI Developer | Cybersecurity Enthusiast",
+  "rotating_phrases": [
+    "Building AI-Powered Applications",
+    "Developing Intelligent Monitoring Systems",
+    "Automating Business Operations",
+    "Building Secure and Scalable Platforms",
+    "Exploring Artificial Intelligence and Cybersecurity"
+  ],
+  "about": [
+    "I am a software developer who builds full-stack platforms, AI and LLM applications, and automation for business operations.",
+    "Most of my work sits where data meets decisions: social listening and intelligent monitoring, operational analytics, and the APIs and integrations that connect systems together.",
+    "I care about application security and treat it as part of how software gets built."
+  ],
+  "currently_building": [
+    {
+      "icon": "radar",
+      "title": "AI-powered monitoring platforms",
+      "description": "Social listening that collects, classifies and summarises what is being said."
+    },
+    {
+      "icon": "tag",
+      "title": "Classification and semantic analysis",
+      "description": "Sorting text by topic, intent and sentiment with LLMs and embeddings."
+    },
+    {
+      "icon": "report",
+      "title": "Automated reporting systems",
+      "description": "Recurring reports that build and deliver themselves on a schedule."
+    },
+    {
+      "icon": "chart",
+      "title": "Operational analytics platforms",
+      "description": "Dashboards that turn day-to-day operations data into decisions."
+    },
+    {
+      "icon": "cpu",
+      "title": "Local and open-source AI models",
+      "description": "Running open models on my own hardware and comparing them with hosted ones."
+    },
+    {
+      "icon": "server",
+      "title": "Secure, scalable backend architecture",
+      "description": "APIs and services designed to stay safe and predictable as they grow."
+    }
+  ],
+  "expertise": [
+    {
+      "icon": "code",
+      "title": "Full-Stack Development",
+      "description": "End-to-end web platforms, from the data model to the interface.",
+      "tech": [
+        "ASP.NET Core",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "icon": "sparkle",
+      "title": "Artificial Intelligence and LLMs",
+      "description": "LLM-backed features: classification, semantic search and assistants.",
+      "tech": [
+        "LLM APIs",
+        "Embeddings",
+        "Local models"
+      ]
+    },
+    {
+      "icon": "bolt",
+      "title": "Automation Engineering",
+      "description": "Scheduled jobs and workflows that remove repetitive manual work.",
+      "tech": [
+        "Python",
+        "n8n",
+        "Docker"
+      ]
+    },
+    {
+      "icon": "chart",
+      "title": "Monitoring and Analytics",
+      "description": "Social listening and operational dashboards that surface what matters.",
+      "tech": [
+        "PostgreSQL",
+        "Python",
+        "Dashboards"
+      ]
+    },
+    {
+      "icon": "plug",
+      "title": "API and System Integrations",
+      "description": "REST APIs, webhooks and connectors between internal systems.",
+      "tech": [
+        "REST APIs",
+        "Webhooks",
+        "Telegram"
+      ]
+    },
+    {
+      "icon": "database",
+      "title": "Database Engineering",
+      "description": "Relational modelling, migrations and vector search.",
+      "tech": [
+        "PostgreSQL",
+        "SQL",
+        "pgvector"
+      ]
+    },
+    {
+      "icon": "layers",
+      "title": "DevOps and Infrastructure",
+      "description": "Containerised deployments behind a reverse proxy.",
+      "tech": [
+        "Docker",
+        "Nginx",
+        "Coolify"
+      ]
+    },
+    {
+      "icon": "shield",
+      "title": "Application Security",
+      "description": "Reviewing and hardening my own projects before release.",
+      "tech": [
+        "Code review",
+        "Kali Linux",
+        "Burp Suite"
+      ]
+    }
+  ],
+  "research": {
+    "_comment": "status must be one of: applied, ongoing, exploring. Columns with no items are not rendered.",
+    "columns": {
+      "applied": "Applied in projects",
+      "ongoing": "Ongoing experiments",
+      "exploring": "Exploring next"
+    },
+    "items": [
+      {
+        "title": "Embedding models and semantic search",
+        "status": "applied"
+      },
+      {
+        "title": "Reranking models",
+        "status": "applied"
+      },
+      {
+        "title": "Retrieval-augmented generation",
+        "status": "applied"
+      },
+      {
+        "title": "Topic discovery and clustering",
+        "status": "applied"
+      },
+      {
+        "title": "Intelligent classification",
+        "status": "applied"
+      },
+      {
+        "title": "Sentiment analysis",
+        "status": "applied"
+      },
+      {
+        "title": "Local LLM deployment",
+        "status": "ongoing"
+      },
+      {
+        "title": "Open-source language models",
+        "status": "ongoing"
+      },
+      {
+        "title": "AI evaluation and benchmarking",
+        "status": "ongoing"
+      }
+    ]
+  },
+  "statistics": {
+    "_comment": "Tiles are shown in this order; a tile whose value is 0 is hidden. Private repositories are counted only when the workflow token can read them (see docs/MAINTAINING.md); only aggregate numbers are ever stored.",
+    "tiles": [
+      "contributions_year",
+      "commits_total",
+      "pull_requests",
+      "repositories",
+      "active_repositories",
+      "issues",
+      "stars"
+    ],
+    "exclude_languages": [],
+    "max_languages": 6,
+    "active_repository_days": 90
+  },
+  "contact": [
+    {
+      "icon": "github",
+      "label": "GitHub",
+      "value": "faisal4042",
+      "url": "https://github.com/faisal4042"
+    },
+    {
+      "icon": "x",
+      "label": "X",
+      "value": "@f404r",
+      "url": "https://x.com/f404r"
+    },
+    {
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "value": "",
+      "url": ""
+    },
+    {
+      "icon": "mail",
+      "label": "Email",
+      "value": "",
+      "url": ""
+    },
+    {
+      "icon": "globe",
+      "label": "Portfolio",
+      "value": "",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "A project is rendered only when publish is true. source is 'private' or 'public'; a repository link is added only for public projects that set url. status is free text shown on the card.",
+  "projects": [
+    {
+      "id": "radar-360",
+      "publish": true,
+      "icon": "radar",
+      "title": "Radar 360",
+      "status": "Active development",
+      "source": "private",
+      "url": "",
+      "description": "AI-powered social listening and intelligent monitoring, with semantic classification, topic discovery and operational analytics.",
+      "tech": ["ASP.NET Core", "C#", "React", "TypeScript", "PostgreSQL", "Python", "AI and LLMs"]
+    },
+    {
+      "id": "intelligent-automation",
+      "publish": true,
+      "icon": "bolt",
+      "title": "Intelligent Automation",
+      "status": "Ongoing",
+      "source": "private",
+      "url": "",
+      "description": "Automated business workflows: scheduled reporting, data processing, notifications and system integrations.",
+      "tech": ["Python", "n8n", "Docker", "REST APIs", "Webhooks"]
+    },
+    {
+      "id": "ai-classification-nlp",
+      "publish": true,
+      "icon": "tag",
+      "title": "AI Classification and NLP",
+      "status": "Ongoing",
+      "source": "private",
+      "url": "",
+      "description": "Semantic analysis, intelligent classification, sentiment analysis, topic discovery, embeddings and clustering.",
+      "tech": ["Python", "FastAPI", "LLMs", "Embeddings", "pgvector"]
+    },
+    {
+      "id": "operational-intelligence",
+      "publish": true,
+      "icon": "chart",
+      "title": "Operational Intelligence",
+      "status": "Ongoing",
+      "source": "private",
+      "url": "",
+      "description": "Performance monitoring, operational dashboards, workforce analytics and business intelligence.",
+      "tech": ["Python", "PostgreSQL", "SQL", "Dashboards"]
+    },
+    {
+      "id": "bots-integrations",
+      "publish": true,
+      "icon": "bot",
+      "title": "Bots and Integrations",
+      "status": "Ongoing",
+      "source": "private",
+      "url": "",
+      "description": "Intelligent assistants, Telegram bots, API integrations and automated notification systems.",
+      "tech": ["Python", "Telegram Bots", "REST APIs", "Webhooks"]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "_comment": "Only list technologies backed by real project work. Categories render in this order; a category with no items is skipped.",
+  "categories": [
+    {
+      "icon": "code",
+      "title": "Frontend",
+      "items": ["React", "TypeScript", "JavaScript", "HTML5", "CSS3"]
+    },
+    {
+      "icon": "server",
+      "title": "Backend",
+      "items": ["C#", ".NET", "ASP.NET Core", "Python", "FastAPI"]
+    },
+    {
+      "icon": "sparkle",
+      "title": "Artificial Intelligence",
+      "items": ["LLMs", "NLP", "Embeddings", "RAG", "Semantic Search", "Clustering", "Local AI Models"]
+    },
+    {
+      "icon": "database",
+      "title": "Databases",
+      "items": ["PostgreSQL", "SQL", "pgvector"]
+    },
+    {
+      "icon": "layers",
+      "title": "DevOps and Infrastructure",
+      "items": ["Docker", "Linux", "Nginx", "Git", "GitHub", "Coolify"]
+    },
+    {
+      "icon": "bolt",
+      "title": "Automation",
+      "items": ["n8n", "REST APIs", "Webhooks", "Telegram Bots"]
+    },
+    {
+      "icon": "shield",
+      "title": "Cybersecurity",
+      "items": ["Kali Linux", "Burp Suite", "Application Security"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": [
+    "A certification is rendered only when publish is true AND name, issuer and issue_date are filled in.",
+    "Dates use YYYY-MM (or YYYY-MM-DD). Leave expiry_date empty for certifications that do not expire.",
+    "credential_id is shown only when show_credential_id is true.",
+    "The Verified mark appears only when verified is true AND verify_url is set.",
+    "logo is an optional PNG/JPG/SVG path inside the repository, for example assets/certifications/logos/copc.png.",
+    "Cards follow the order of this list, grouped by the order of categories. Empty categories are not shown."
+  ],
+  "categories": [
+    "Professional and Operations Management",
+    "Artificial Intelligence and Machine Learning",
+    "Software Development",
+    "Cybersecurity",
+    "Cloud Computing and DevOps",
+    "Data Analytics"
+  ],
+  "certifications": [
+    {
+      "id": "copc",
+      "publish": false,
+      "name": "",
+      "issuer": "",
+      "category": "Professional and Operations Management",
+      "issue_date": "",
+      "expiry_date": "",
+      "credential_id": "",
+      "show_credential_id": false,
+      "verify_url": "",
+      "verified": false,
+      "logo": "",
+      "_draft_note": "COPC certification: waiting for the exact official title, issuing organization, issue date and verification details before this can be published."
+    }
+  ]
+}
