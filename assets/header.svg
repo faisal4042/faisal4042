@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Faisal, Software Developer and Cybersecurity Enthusiast">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Faisal, Software Developer, AI Builder and Cybersecurity Enthusiast">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -21,7 +21,7 @@
     </clipPath>
     <clipPath id="type">
       <rect x="104" y="218" width="0" height="40">
-        <animate attributeName="width" values="0;412;412;0;0" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;442;442;0;0" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
@@ -34,13 +34,13 @@
     <!-- Left: identity -->
     <text x="72" y="84" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="5" fill="url(#accent)">HELLO, I'M</text>
     <text x="68" y="162" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" fill="#f8fafc">Faisal</text>
-    <text x="72" y="204" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#cbd5e1">Software Developer  ·  Cybersecurity Enthusiast</text>
+    <text x="72" y="204" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#cbd5e1">Software Developer  ·  AI Builder  ·  Cybersecurity Enthusiast</text>
 
     <!-- Terminal line with typing effect -->
     <text x="72" y="246" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="20" font-weight="700" fill="#34d399">$</text>
-    <text x="104" y="246" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="20" fill="#94a3b8" textLength="400" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">building secure internal platforms</text>
+    <text x="104" y="246" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="20" fill="#94a3b8" textLength="430" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">building secure, AI-powered platforms</text>
     <rect x="104" y="228" width="10" height="22" fill="#22d3ee">
-      <animate attributeName="x" values="104;516;516;104;104" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="104;546;546;104;104" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.5;1;1" dur="1s" repeatCount="indefinite"/>
     </rect>
 

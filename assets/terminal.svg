@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-label="Terminal: Faisal is a software developer and cybersecurity enthusiast, focused on web platforms, automation, monitoring and analytics, and application security, currently building a monitoring platform on ASP.NET Core and React">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-label="Terminal: Faisal is a software developer, AI builder and cybersecurity enthusiast, focused on web platforms, AI and LLM apps, automation, monitoring, and application security, currently building a monitoring platform on ASP.NET Core and React">
   <defs>
     <clipPath id="card">
       <rect x="0.5" y="0.5" width="1199" height="295" rx="16"/>
@@ -20,10 +20,10 @@
 
   <g font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="19">
     <text x="40" y="90"><tspan fill="#34d399" font-weight="700">$</tspan><tspan fill="#f1f5f9" dx="12">whoami</tspan></text>
-    <text x="40" y="122" fill="#94a3b8">Faisal · software developer · cybersecurity enthusiast</text>
+    <text x="40" y="122" fill="#94a3b8">Faisal · software developer · AI builder · cybersecurity enthusiast</text>
 
     <text x="40" y="164"><tspan fill="#34d399" font-weight="700">$</tspan><tspan fill="#f1f5f9" dx="12">cat focus.txt</tspan></text>
-    <text x="40" y="196" fill="#94a3b8">web platforms · automation · monitoring and analytics · application security</text>
+    <text x="40" y="196" fill="#94a3b8">web platforms · AI and LLM apps · automation · monitoring · application security</text>
 
     <text x="40" y="238"><tspan fill="#34d399" font-weight="700">$</tspan><tspan fill="#f1f5f9" dx="12">cat now.txt</tspan></text>
     <text x="40" y="270" fill="#94a3b8" textLength="594" lengthAdjust="spacingAndGlyphs">building a monitoring platform on ASP.NET Core and React</text>

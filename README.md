@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Faisal, Software Developer and Cybersecurity Enthusiast" width="100%">
+  <img src="assets/header.svg" alt="Faisal, Software Developer, AI Builder and Cybersecurity Enthusiast" width="100%">
 </p>
 
 <p align="center">
@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Faisal: software developer and cybersecurity enthusiast. Focus: web platforms, automation, monitoring and analytics, application security. Now: building a monitoring platform on ASP.NET Core and React." width="100%">
+  <img src="assets/terminal.svg" alt="Faisal: software developer, AI builder and cybersecurity enthusiast. Focus: web platforms, AI and LLM apps, automation, monitoring, application security. Now: building a monitoring platform on ASP.NET Core and React." width="100%">
 </p>
 
 <h2 align="center">What I do</h2>
 
 <p align="center">
-  <img src="assets/focus.svg" alt="Web platforms: full-stack applications with ASP.NET Core, React and TypeScript. Automation: scheduled reports and data pipelines with Python, PowerShell and Docker. Monitoring and analytics: dashboards and analysis tools on PostgreSQL. Application security: reviewing and hardening my own projects before release." width="100%">
+  <img src="assets/focus.svg" alt="Web platforms: full-stack applications with ASP.NET Core, React and TypeScript. AI and LLM applications: assistants, chatbots and text analysis built on large language models, cloud and local. Automation: scheduled reports and data pipelines with Python, PowerShell and Docker. Bots and integrations: Telegram and chat bots that connect people to internal systems. Monitoring and analytics: dashboards and analysis tools on PostgreSQL. Application security: reviewing and hardening my own projects before release." width="100%">
 </p>
 
 <h2 align="center">Tech stack</h2>
@@ -50,12 +50,14 @@
 
 ## بالعربية
 
-أنا فيصل، مطوّر برمجيات مهتم بالأمن السيبراني. أبني منصات وأدوات داخلية تحوّل بيانات العمل اليومية إلى قرارات: تقارير مؤتمتة، لوحات رصد ومتابعة، وبوتات. أتعامل مع الأمان كجزء من البناء نفسه، من أول سطر حتى النشر.
+أنا فيصل، مطوّر برمجيات مهتم بالذكاء الاصطناعي والأمن السيبراني. أبني منصات وأدوات داخلية تحوّل بيانات العمل اليومية إلى قرارات: تقارير مؤتمتة، لوحات رصد ومتابعة، ومساعدات وبوتات تعمل بالذكاء الاصطناعي. أتعامل مع الأمان كجزء من البناء نفسه، من أول سطر حتى النشر.
 
 **ما أعمل عليه**
 
 - **منصات الويب:** تطبيقات متكاملة من قاعدة البيانات حتى الواجهة، باستخدام ASP.NET Core و React.
+- **الذكاء الاصطناعي:** مساعدات وبوتات محادثة وتحليل نصوص مبنية على النماذج اللغوية الكبيرة، السحابية والمحلية.
 - **الأتمتة:** تقارير مجدولة ومعالجة بيانات تغني عن العمل اليدوي المتكرر، باستخدام Python.
+- **البوتات والربط:** بوتات تيليجرام ومحادثة تربط الناس بالأنظمة الداخلية.
 - **الرصد والتحليل:** لوحات متابعة وأدوات تحليل تجعل البيانات التشغيلية مقروءة، على PostgreSQL.
 - **أمن التطبيقات:** مراجعة مشاريعي وتحصينها قبل النشر.
 
