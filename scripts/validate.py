@@ -106,6 +106,20 @@ def check_data() -> None:
                 fail("data/stats.json: unexpected fields (only aggregate numbers may be stored)")
         except ValueError as error:
             fail(f"data/stats.json: {error}")
+    usage_file = DATA / "claude_usage.json"
+    if usage_file.exists():
+        try:
+            usage = json.loads(usage_file.read_text(encoding="utf-8"))
+            if set(usage) - {"schema", "source", "updated_at", "days"}:
+                fail("data/claude_usage.json: unexpected fields (only aggregate counts may be stored)")
+            for day, models in usage.get("days", {}).items():
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+                    fail(f"data/claude_usage.json: unexpected key {day[:20]}")
+                for model, row in models.items():
+                    if not re.fullmatch(r"claude-[a-z0-9-]+", model) or len(row) != 5 or not all(isinstance(v, int) and v >= 0 for v in row):
+                        fail(f"data/claude_usage.json: unexpected entry on {day}")
+        except ValueError as error:
+            fail(f"data/claude_usage.json: {error}")
 
 
 def check_readme() -> int:

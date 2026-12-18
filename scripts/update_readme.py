@@ -10,6 +10,7 @@ from __future__ import annotations
 import html
 import json
 
+from generate_ai_usage import compact as usage_compact, pretty_day as usage_day, summary as usage_summary
 from generate_certifications import detail_lines, is_verified, plain_name, published
 from svgkit import DATA, ROOT, has_pair, load, slug, svg_size
 
@@ -142,6 +143,29 @@ def build() -> str:
         ) if has_pair(f"statistics/{name}")]
         if cards:
             parts.append(section("Contribution Activity", grid(cards)))
+
+    try:
+        usage = json.loads((DATA / "claude_usage.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        usage = None
+    if usage and usage.get("days"):
+        info = usage_summary(usage)
+        cards = [picture(f"statistics/claude-tile-{key}", f"Claude Code {label}: {value}") for key, label, value in (
+            ("total", "total tokens", usage_compact(info["total"])),
+            ("output", "output tokens", usage_compact(info["output"])),
+            ("requests", "requests", f'{info["requests"]:,}'),
+            ("days", "active days", str(info["active_days"])),
+        ) if has_pair(f"statistics/claude-tile-{key}")]
+        charts = [picture(f"statistics/{name}", alt) for name, alt in (
+            ("claude-models", "Claude Code tokens by model: " + ", ".join(f"{n} {usage_compact(v)}" for n, v in info["models"][:6])),
+            ("claude-daily", "Claude Code tokens per day over the last 30 days"),
+        ) if has_pair(f"statistics/{name}")]
+        if cards or charts:
+            parts.append(section(
+                "Claude Code Usage", grid(cards) if cards else "", grid(charts) if charts else "",
+                note(f'Counted from Claude Code session logs on my workstation since {usage_day(info["since"], year=True)}'
+                     f' · Total tokens include cached context · Last update: {usage.get("updated_at", "")[:10]}'),
+            ))
 
     cards = []
     for item in profile["contact"]:

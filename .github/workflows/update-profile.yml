@@ -43,6 +43,7 @@ jobs:
         run: |
           python3 scripts/generate_assets.py
           python3 scripts/generate_certifications.py
+          python3 scripts/generate_ai_usage.py --offline
 
       - name: Rebuild README
         run: python3 scripts/update_readme.py

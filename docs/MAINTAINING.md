@@ -18,10 +18,11 @@ data file; the scripts and the workflow do the rest.
 | `scripts/generate_assets.py` | Hero banner and content cards |
 | `scripts/generate_certifications.py` | Certification cards |
 | `scripts/generate_statistics.py` | Fetches statistics into `data/stats.json` and draws the statistics cards |
+| `scripts/generate_ai_usage.py` | Reads Claude Code token usage from local logs into `data/claude_usage.json` and draws the usage cards |
 | `scripts/update_readme.py` | Rebuilds `README.md` |
 | `scripts/validate.py` | Checks files, paths and privacy before anything is committed |
 
-Do not edit `README.md`, `assets/` or `data/stats.json` by hand: the next run overwrites them.
+Do not edit `README.md`, `assets/`, `data/stats.json` or `data/claude_usage.json` by hand: the next run overwrites them.
 
 Every image exists twice (`-dark.svg` and `-light.svg`) and the README picks the one
 that matches the visitor's GitHub theme. Cards are 410px wide, so two sit side by side
@@ -71,6 +72,28 @@ To switch to public-only statistics on purpose, delete `data/stats.json` (or run
 `generate_statistics.py --reset`) and remove the secret.
 
 The note under the statistics always says which of the two the numbers cover.
+
+## Claude Code usage
+
+The "Claude Code Usage" section is counted from the session logs Claude Code keeps on
+the machine it runs on. GitHub Actions cannot see those logs, so the workflow only
+redraws the cards from `data/claude_usage.json`. To refresh the numbers, run this on
+that machine and push:
+
+```bash
+python scripts/generate_ai_usage.py
+python scripts/update_readme.py
+python scripts/validate.py
+git add README.md assets data/claude_usage.json
+git commit -m "Refresh Claude Code usage"
+git push
+```
+
+Only per-day, per-model token and request counts are stored. Prompts, replies, file
+names, project names and session ids are never written. Claude Code deletes old logs
+after a while, so days already stored are kept and the totals keep growing from the
+first recorded day. To remove the section, delete `data/claude_usage.json` and the
+`claude-*` files in `assets/statistics/`.
 
 ## Add a certification
 
