@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Faisal, Software Developer and Cybersecurity Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0d2233"/>
+      <stop offset="1" stop-color="#0a3a3d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+    <clipPath id="type">
+      <rect x="104" y="218" width="0" height="40">
+        <animate attributeName="width" values="0;412;412;0;0" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="1000" cy="150" r="300" fill="url(#glow)"/>
+
+    <!-- Left: identity -->
+    <text x="72" y="84" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="5" fill="url(#accent)">HELLO, I'M</text>
+    <text x="68" y="162" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" fill="#f8fafc">Faisal</text>
+    <text x="72" y="204" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#cbd5e1">Software Developer  ·  Cybersecurity Enthusiast</text>
+
+    <!-- Terminal line with typing effect -->
+    <text x="72" y="246" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="20" font-weight="700" fill="#34d399">$</text>
+    <text x="104" y="246" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="20" fill="#94a3b8" textLength="400" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">building secure internal platforms</text>
+    <rect x="104" y="228" width="10" height="22" fill="#22d3ee">
+      <animate attributeName="x" values="104;516;516;104;104" keyTimes="0;0.32;0.86;0.94;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5;0.5;1;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right: shield with code mark -->
+    <g transform="translate(1000 160)">
+      <path d="M0 -112 L96 -78 V4 C96 62 54 100 0 122 C-54 100 -96 62 -96 4 V-78 Z" fill="#22d3ee" fill-opacity="0.07" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M0 -88 L74 -62 V4 C74 48 42 78 0 96 C-42 78 -74 48 -74 4 V-62 Z" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5" stroke-linejoin="round"/>
+      <g fill="none" stroke="#f8fafc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-26 -22 L-50 2 L-26 26"/>
+        <path d="M26 -22 L50 2 L26 26"/>
+        <path d="M10 -32 L-10 36" stroke="url(#accent)"/>
+      </g>
+    </g>
+
+    <!-- Decorative nodes -->
+    <g fill="#22d3ee">
+      <circle cx="812" cy="62" r="3" fill-opacity="0.7"/>
+      <circle cx="846" cy="250" r="2.5" fill-opacity="0.5"/>
+      <circle cx="1150" cy="52" r="2.5" fill-opacity="0.5"/>
+      <circle cx="1138" cy="268" r="3" fill-opacity="0.7"/>
+    </g>
+    <g fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.5">
+      <path d="M812 62 L900 96"/>
+      <path d="M846 250 L912 214"/>
+      <path d="M1150 52 L1092 92"/>
+      <path d="M1138 268 L1084 226"/>
+    </g>
+
+    <rect x="0" y="314" width="1200" height="6" fill="url(#accent)"/>
+  </g>
+</svg>
