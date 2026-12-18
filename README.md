@@ -104,22 +104,6 @@ I care about application security and treat it as part of how software gets buil
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/monthly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/monthly-light.svg"><img src="assets/statistics/monthly-dark.svg" width="410" alt="Contributions per month over the last 12 months"></picture>
 </p>
 
-## Claude Code Usage
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-tile-total-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-tile-total-light.svg"><img src="assets/statistics/claude-tile-total-dark.svg" width="160" alt="Claude Code total tokens: 1.19B"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-tile-output-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-tile-output-light.svg"><img src="assets/statistics/claude-tile-output-dark.svg" width="160" alt="Claude Code output tokens: 8.99M"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-tile-requests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-tile-requests-light.svg"><img src="assets/statistics/claude-tile-requests-dark.svg" width="160" alt="Claude Code requests: 5,956"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-tile-days-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-tile-days-light.svg"><img src="assets/statistics/claude-tile-days-dark.svg" width="160" alt="Claude Code active days: 16"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-models-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-models-light.svg"><img src="assets/statistics/claude-models-dark.svg" width="410" alt="Claude Code tokens by model: Fable 5.2 735M, Fable 5.1 437M, Opus 5.5 16.5M, Haiku 5.5 158K"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/claude-daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/claude-daily-light.svg"><img src="assets/statistics/claude-daily-dark.svg" width="410" alt="Claude Code tokens per day over the last 30 days"></picture>
-</p>
-
-<p align="center"><sub>Counted from Claude Code session logs on my workstation since Nov 21, 2026 · Total tokens include cached context · Last update: 2026-12-18</sub></p>
-
 ## Contact
 
 <p align="center">
