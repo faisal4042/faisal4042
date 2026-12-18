@@ -1,0 +1,67 @@
+name: Update profile
+
+# Refreshes the statistics, regenerates every card and rebuilds the README.
+# Setup and troubleshooting: docs/MAINTAINING.md
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # every day at 03:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - ".github/workflows/update-profile.yml"
+
+# Nothing is granted by default; the job below asks only for what it needs.
+permissions: {}
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # commit the regenerated README and assets
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # PROFILE_STATS_TOKEN is optional. Without it only public data is visible.
+      # If it fails or expires, the last valid data/stats.json is kept.
+      - name: Refresh statistics
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_statistics.py
+
+      - name: Generate cards
+        run: |
+          python3 scripts/generate_assets.py
+          python3 scripts/generate_certifications.py
+
+      - name: Rebuild README
+        run: python3 scripts/update_readme.py
+
+      # Stops the run before anything is committed if a file is broken
+      # or private information would be published.
+      - name: Validate
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: python3 scripts/validate.py
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain -- README.md assets data/stats.json)" ]; then
+            echo "Nothing to update."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/stats.json
+          git commit -m "Update profile assets and statistics"
+          git push
