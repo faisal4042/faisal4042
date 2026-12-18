@@ -4,32 +4,75 @@
     "Dates use YYYY-MM (or YYYY-MM-DD). Leave expiry_date empty for certifications that do not expire.",
     "credential_id is shown only when show_credential_id is true.",
     "The Verified mark appears only when verified is true AND verify_url is set.",
+    "Put \\n inside a long name to choose where it breaks; names use at most three lines.",
     "logo is an optional PNG/JPG/SVG path inside the repository, for example assets/certifications/logos/copc.png.",
     "Cards follow the order of this list, grouped by the order of categories. Empty categories are not shown."
   ],
   "categories": [
     "Professional and Operations Management",
+    "Cybersecurity",
+    "Networking and Infrastructure",
     "Artificial Intelligence and Machine Learning",
     "Software Development",
-    "Cybersecurity",
     "Cloud Computing and DevOps",
     "Data Analytics"
   ],
   "certifications": [
     {
-      "id": "copc",
-      "publish": false,
-      "name": "",
-      "issuer": "",
+      "id": "copc-hpmt",
+      "publish": true,
+      "name": "COPC® High Performance\nManagement Techniques\nCertified Professional Manager",
+      "issuer": "COPC Inc.",
       "category": "Professional and Operations Management",
-      "issue_date": "",
+      "issue_date": "2026-10",
       "expiry_date": "",
       "credential_id": "",
       "show_credential_id": false,
       "verify_url": "",
       "verified": false,
-      "logo": "",
-      "_draft_note": "COPC certification: waiting for the exact official title, issuing organization, issue date and verification details before this can be published."
+      "logo": ""
+    },
+    {
+      "id": "ecppt",
+      "publish": true,
+      "name": "eCPPT Certified Professional\nPenetration Tester",
+      "issuer": "INE",
+      "category": "Cybersecurity",
+      "issue_date": "2024-02",
+      "expiry_date": "",
+      "credential_id": "",
+      "show_credential_id": false,
+      "verify_url": "",
+      "verified": false,
+      "logo": ""
+    },
+    {
+      "id": "ejpt",
+      "publish": true,
+      "name": "eJPT eLearnSecurity Junior\nPenetration Tester",
+      "issuer": "INE Security",
+      "category": "Cybersecurity",
+      "issue_date": "2021-05",
+      "expiry_date": "",
+      "credential_id": "",
+      "show_credential_id": false,
+      "verify_url": "",
+      "verified": false,
+      "logo": ""
+    },
+    {
+      "id": "ccna",
+      "publish": true,
+      "name": "CCNA Cisco Certified\nNetwork Associate",
+      "issuer": "Cisco",
+      "category": "Networking and Infrastructure",
+      "issue_date": "2024-01",
+      "expiry_date": "2027-01",
+      "credential_id": "",
+      "show_credential_id": false,
+      "verify_url": "",
+      "verified": false,
+      "logo": ""
     }
   ]
 }

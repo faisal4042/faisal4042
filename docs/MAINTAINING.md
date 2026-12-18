@@ -103,6 +103,7 @@ Rules the generator enforces:
 - The credential ID is shown only when `show_credential_id` is true.
 - "Verified credential" appears, and the card links to `verify_url`, only when `verified` is true and `verify_url` is set. Use the issuer's own verification page.
 - Leave `expiry_date` empty for a certification that does not expire.
+- A long name may contain `\n` to choose where it breaks. Names use at most three lines.
 - If `publish` is true but a required field is missing or a date is malformed, the card is skipped and the validation step fails, naming the field. Fix the entry or set `publish` to false.
 
 Copy the title, issuer and dates from the certificate itself.

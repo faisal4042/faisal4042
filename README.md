@@ -60,6 +60,15 @@ I care about application security and treat it as part of how software gets buil
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-07-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-07-light.svg"><img src="assets/cards/stack-07-dark.svg" width="410" alt="Cybersecurity: Kali Linux, Burp Suite, Application Security"></picture>
 </p>
 
+## Professional Certifications
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/certifications/copc-hpmt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/certifications/copc-hpmt-light.svg"><img src="assets/certifications/copc-hpmt-dark.svg" width="410" alt="COPC® High Performance Management Techniques Certified Professional Manager, COPC Inc. Issued Oct 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/certifications/ecppt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/certifications/ecppt-light.svg"><img src="assets/certifications/ecppt-dark.svg" width="410" alt="eCPPT Certified Professional Penetration Tester, INE. Issued Feb 2024"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/certifications/ejpt-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/certifications/ejpt-light.svg"><img src="assets/certifications/ejpt-dark.svg" width="410" alt="eJPT eLearnSecurity Junior Penetration Tester, INE Security. Issued May 2021"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/certifications/ccna-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/certifications/ccna-light.svg"><img src="assets/certifications/ccna-dark.svg" width="410" alt="CCNA Cisco Certified Network Associate, Cisco. Issued Jan 2024 · Expires Jan 2027"></picture>
+</p>
+
 ## AI Research and Experiments
 
 <p align="center">
@@ -70,8 +79,8 @@ I care about application security and treat it as part of how software gets buil
 ## GitHub Statistics
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-contributions-year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-contributions-year-light.svg"><img src="assets/statistics/tile-contributions-year-dark.svg" width="160" alt="Contributions in the last 12 months: 256"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-commits-total-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-commits-total-light.svg"><img src="assets/statistics/tile-commits-total-dark.svg" width="160" alt="Commits: 240"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-contributions-year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-contributions-year-light.svg"><img src="assets/statistics/tile-contributions-year-dark.svg" width="160" alt="Contributions in the last 12 months: 258"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-commits-total-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-commits-total-light.svg"><img src="assets/statistics/tile-commits-total-dark.svg" width="160" alt="Commits: 242"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-pull-requests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-pull-requests-light.svg"><img src="assets/statistics/tile-pull-requests-dark.svg" width="160" alt="Pull requests: 26"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-repositories-light.svg"><img src="assets/statistics/tile-repositories-dark.svg" width="160" alt="Repositories: 12"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/tile-active-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/tile-active-repositories-light.svg"><img src="assets/statistics/tile-active-repositories-dark.svg" width="160" alt="Active repositories: 6"></picture>
@@ -83,7 +92,7 @@ I care about application security and treat it as part of how software gets buil
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/languages-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/languages-code-light.svg"><img src="assets/statistics/languages-code-dark.svg" width="410" alt="Share of code by language, largest first: C#, TypeScript, HTML, Python, PLpgSQL, CSS"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/languages-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/languages-repositories-light.svg"><img src="assets/statistics/languages-repositories-dark.svg" width="410" alt="Repositories per main language: Python 4, C# 3, HTML 1, JavaScript 1, TypeScript 1"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/languages-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/statistics/languages-repositories-light.svg"><img src="assets/statistics/languages-repositories-dark.svg" width="410" alt="Repositories per main language: Python 5, C# 3, HTML 1, JavaScript 1, TypeScript 1"></picture>
 </p>
 
 <p align="center"><sub>Measured by GitHub Linguist across my own repositories, private ones included; forks are excluded.<br>The percentages describe how the code is distributed, not how proficient I am in each language.</sub></p>

@@ -100,8 +100,16 @@ def detail_lines(cert: dict) -> list[str]:
     return lines
 
 
+def plain_name(cert: dict) -> str:
+    return " ".join(str(cert["name"]).split())
+
+
 def name_lines(cert: dict) -> list[str]:
-    return wrap(cert["name"], HALF - 90 - PAD, 15, 0.56)[:2]
+    """Up to three lines. A "\\n" in the name forces a line break at that point."""
+    lines: list[str] = []
+    for part in str(cert["name"]).split("\n"):
+        lines += wrap(part.strip(), HALF - 90 - PAD, 15, 0.56)
+    return lines[:3]
 
 
 def card_height(cert: dict) -> int:
@@ -127,7 +135,7 @@ def card(cert: dict, t: dict, height: int) -> str:
     if is_verified(cert):
         y += 17
         body += icon("check", 90, y - 10, 12, t["a2"], 2.8) + text(107, y, "Verified credential", 11.5, t["accent_text"], 600)
-    spoken = f'{cert["name"]}, issued by {cert["issuer"]}. ' + ". ".join(detail_lines(cert)) + "."
+    spoken = f'{plain_name(cert)}, issued by {cert["issuer"].rstrip(".")}. ' + ". ".join(detail_lines(cert)) + "."
     if is_verified(cert):
         spoken += " Verified credential."
     return document(w, height, spoken, body, t)
